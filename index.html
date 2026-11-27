@@ -551,6 +551,16 @@
       white-space: nowrap;
     }
 
+    .pub-award {
+      margin-top: 8px;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 1.5;
+      font-weight: 500;
+      color: var(--honor);
+      text-wrap: balance;
+    }
+
     .pub-links {
       display: flex;
       flex-wrap: wrap;
@@ -818,6 +828,10 @@
 
         <ul class="news" id="news-list">
           <li>
+            <div class="news-meta"><time datetime="2026-11">Nov 2026</time><span class="tag tag-award">Award</span></div>
+            <p><a href="#glint">GLINT</a> was selected as one of 15 winners of the <b>Qualcomm Innovation Fellowship Korea 2026</b>.</p>
+          </li>
+          <li>
             <div class="news-meta"><time datetime="2026-09">Sep 2026</time><span class="tag">Paper</span></div>
             <p><a href="#mosdot">MoSDOT</a> was accepted to <b>NeurIPS 2026</b>.</p>
           </li>
@@ -920,6 +934,7 @@
               <p class="pub-venue">CVPR 2026<span class="pub-honor">Oral</span><span class="pub-honor">Best Paper Award Candidate (Top 1.8%)</span></p>
               <h3 class="pub-title">GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport</h3>
               <p class="pub-authors"><b>Youngju Na</b>, <a href="https://scholar.google.com/citations?user=ie5ew-IAAAAJ">Jaeseong Yun</a>, <a href="https://scholar.google.com/citations?user=WM2AjCoAAAAJ">Soohyun Ryu</a>, <a href="https://blandocs.github.io/">Hyunsu Kim</a>, <a href="https://sgvr.kaist.ac.kr/~sungeui/">Sung-Eui Yoon</a>, and <a href="https://www.linkedin.com/in/suyong-yeon-89550723/">Suyong Yeon</a></p>
+              <p class="pub-award">Qualcomm Innovation Fellowship Korea 2026 Winner</p>
               <p class="pub-links">
                 <a href="https://youngju-na.github.io/GLINT/">Project</a>
                 <a href="https://arxiv.org/abs/2603.26181">Paper</a>
@@ -1046,8 +1061,15 @@
           <ul class="spec-list">
             <li>
               <div>
+                <p class="item-title">Winner, Qualcomm Innovation Fellowship Korea 2026</p>
+                <p class="item-sub">One of 15 winning papers</p>
+              </div>
+              <span class="item-date">2026</span>
+            </li>
+            <li>
+              <div>
                 <p class="item-title">Best Paper Award Candidate, CVPR 2026</p>
-                <p class="item-sub">GLINT, Top 1.8%</p>
+                <p class="item-sub">Top 1.8%</p>
               </div>
               <span class="item-date">2026</span>
             </li>
@@ -1141,7 +1163,7 @@
             <li>
               <div>
                 <p class="item-title">Reviewer</p>
-                <p class="item-sub">CVPR · ICCV · ICLR · NeurIPS · Transactions on Computational Imaging</p>
+                <p class="item-sub">CVPR · ICCV · ICLR · ICML · NeurIPS · Transactions on Computational Imaging</p>
               </div>
             </li>
           </ul>
