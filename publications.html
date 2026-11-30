@@ -467,6 +467,29 @@
       gap: 44px;
     }
 
+    .pub-year {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      font-family: var(--mono);
+      font-size: 14px;
+      line-height: 1.5;
+      font-weight: 500;
+      color: var(--text-2);
+    }
+
+    .pub-year::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .pubs + .pub-year {
+      margin-top: 64px;
+    }
+
     .pub {
       display: grid;
       grid-template-columns: var(--col) minmax(0, 1fr);
@@ -798,6 +821,7 @@
           <p class="section-intro">Domestic publications are listed in my <a href="resources/cv.pdf">CV</a>.</p>
         </div>
 
+        <h2 class="pub-year">2026</h2>
         <ul class="pubs">
           <li class="pub" id="heme">
             <a class="pub-thumb" href="https://yoonkicho.github.io/HEME/" tabindex="-1" aria-hidden="true">
@@ -891,7 +915,10 @@
               </p>
             </div>
           </li>
+        </ul>
 
+        <h2 class="pub-year">2025</h2>
+        <ul class="pubs">
           <li class="pub" id="aegisrf">
             <a class="pub-thumb" href="https://sgvr.kaist.ac.kr/~wjkim/AegisRF/" tabindex="-1" aria-hidden="true">
               <img src="resources/paper/bmvc25_aegisrf.png" alt="AegisRF preview" loading="lazy" decoding="async">
@@ -922,7 +949,10 @@
               </p>
             </div>
           </li>
+        </ul>
 
+        <h2 class="pub-year">2024</h2>
+        <ul class="pubs">
           <li class="pub" id="uforecon">
             <a class="pub-thumb" href="https://youngju-na.github.io/uforecon.github.io/" tabindex="-1" aria-hidden="true">
               <img src="resources/paper/uforecon.png" alt="UFORecon preview" loading="lazy" decoding="async">
@@ -938,7 +968,10 @@
               </p>
             </div>
           </li>
+        </ul>
 
+        <h2 class="pub-year">2022</h2>
+        <ul class="pubs">
           <li class="pub" id="skd">
             <a class="pub-thumb" href="https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/ell2.12526" tabindex="-1" aria-hidden="true">
               <img src="resources/paper/skd.png" alt="SKD preview" loading="lazy" decoding="async">
