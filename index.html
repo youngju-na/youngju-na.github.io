@@ -569,6 +569,14 @@
       font-size: 14px;
     }
 
+    .pubs-more {
+      display: inline-block;
+      margin: 44px 0 0 calc(var(--col) + var(--gap));    /* lines up with the paper text column */
+      font-family: var(--mono);
+      font-size: 13px;
+      text-underline-offset: 0.22em;
+    }
+
     /* ---------- CV rows (awards, education, ...) ---------- */
     .spec {
       display: grid;
@@ -755,6 +763,10 @@
         row-gap: 16px;
       }
 
+      .pubs-more {
+        margin-left: 0;
+      }
+
       .spec {
         grid-template-columns: 1fr;
         row-gap: 16px;
@@ -896,7 +908,7 @@
       <div class="container">
         <div class="section-head">
           <h2 class="section-title">Publications</h2>
-          <p class="section-intro">Selected. Full list, including domestic publications, in my <a href="resources/cv.pdf">CV</a>.</p>
+          <p class="section-intro">Selected. See <a href="publications.html">all publications</a>.</p>
         </div>
 
         <ul class="pubs">
@@ -1010,50 +1022,9 @@
             </div>
           </li>
 
-          <li class="pub" id="skd">
-            <a class="pub-thumb" href="https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/ell2.12526" tabindex="-1" aria-hidden="true">
-              <img src="resources/paper/skd.png" alt="SKD preview" loading="lazy" decoding="async">
-            </a>
-            <div class="pub-body">
-              <p class="pub-venue">Electronics Letters 2022</p>
-              <h3 class="pub-title">Shared knowledge distillation for robust multi-scale super-resolution networks</h3>
-              <p class="pub-authors"><b>Youngju Na<sup>*</sup></b>, <a href="https://scholar.google.com/citations?user=-CBfXxYAAAAJ">Hee Hyeon Kim<sup>*</sup></a>, <a href="https://scholar.google.com/citations?user=e4kpG_4AAAAJ">Seok Bong Yoo</a> <span class="note">(<sup>*</sup>Equal contribution)</span></p>
-              <p class="pub-links">
-                <a href="https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/ell2.12526">Paper</a>
-              </p>
-            </div>
-          </li>
-
-          <li class="pub" id="haze-net">
-            <a class="pub-thumb" href="https://arxiv.org/abs/2209.10167" tabindex="-1" aria-hidden="true">
-              <img src="resources/paper/haze-net.png" alt="HAZE-Net preview" loading="lazy" decoding="async">
-            </a>
-            <div class="pub-body">
-              <p class="pub-venue">ACCV 2022</p>
-              <h3 class="pub-title">HAZE-Net: High-frequency attentive super-resolved gaze estimation in low-resolution face images</h3>
-              <p class="pub-authors"><a href="https://scholar.google.com/citations?user=PCMjeNUAAAAJ">Jun-Seok Yun</a>, <b>Youngju Na</b>, <a href="https://scholar.google.com/citations?user=-CBfXxYAAAAJ">Hee Hyeon Kim</a>, <a href="https://scholar.google.com/citations?user=3belJDEAAAAJ">Hyung-Il Kim</a>, <a href="https://scholar.google.com/citations?user=e4kpG_4AAAAJ">Seok Bong Yoo</a></p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/abs/2209.10167">Paper</a>
-                <a href="https://github.com/dbseorms16/HAZE_Net/">Code</a>
-              </p>
-            </div>
-          </li>
-
-          <li class="pub" id="latentgaze">
-            <a class="pub-thumb" href="https://arxiv.org/pdf/2209.10171" tabindex="-1" aria-hidden="true">
-              <img src="resources/paper/latentgaze.png" alt="LatentGaze preview" loading="lazy" decoding="async">
-            </a>
-            <div class="pub-body">
-              <p class="pub-venue">ACCV 2022</p>
-              <h3 class="pub-title">Latentgaze: Cross-domain gaze estimation through gaze-aware analytic latent code manipulation</h3>
-              <p class="pub-authors"><a href="https://scholar.google.com/citations?user=3lEuZtUAAAAJ">Isack Lee</a>, <a href="https://scholar.google.com/citations?user=PCMjeNUAAAAJ">Jun-Seok Yun</a>, <a href="https://scholar.google.com/citations?user=-CBfXxYAAAAJ">Hee Hyeon Kim</a>, <b>Youngju Na</b>, <a href="https://scholar.google.com/citations?user=e4kpG_4AAAAJ">Seok Bong Yoo</a></p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/pdf/2209.10171">Paper</a>
-                <a href="https://github.com/leeisack/LatentGaze/">Code</a>
-              </p>
-            </div>
-          </li>
         </ul>
+
+        <a class="pubs-more" href="publications.html">All publications →</a>
       </div>
     </section>
 
